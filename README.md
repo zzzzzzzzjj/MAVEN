@@ -29,7 +29,7 @@ conda activate samdpo
 
 ## 📚 Datasets
 
-Macrovalue Benchmark and multilevel training set are accessible at [valuedata](https://pan.baidu.com/s/19yDbhuAiiPZI17T6sCu1QQ?pwd=vzuk).
+We will release MacroValue-Bench and a filtered, de-identified version of the multi-level training set upon acceptance.
 
 
 
